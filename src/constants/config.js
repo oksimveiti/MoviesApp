@@ -1,6 +1,8 @@
-import { TMDB_API_KEY, TMDB_BASE_URL, TMDB_IMAGE_BASE_URL } from '@env';
+import { TMDB_API_KEY as API_KEY, TMDB_BASE_URL as BASE_URL, TMDB_IMAGE_BASE_URL as IMAGE_BASE_URL } from '@env';
 
-export { TMDB_API_KEY, TMDB_BASE_URL, TMDB_IMAGE_BASE_URL };
+export const TMDB_API_KEY = API_KEY;
+export const TMDB_BASE_URL = BASE_URL;
+export const TMDB_IMAGE_BASE_URL = IMAGE_BASE_URL;
 
 export const MOVIE_CATEGORIES = [
     { label: 'Now Playing', value: 'now_playing' },
